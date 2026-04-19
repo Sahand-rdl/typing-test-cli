@@ -51,7 +51,7 @@ subset = random.sample(top_300_words, 15)
 # Remove symbols from target words (not really needed here, just done to make the database clear, and homogeneous)
 subset = [re.sub(r'[^\w\s]', '', word) for word in subset]
 
-# Calculate the character error rate within each word (using the levenstein edit distance dp algo https://www.youtube.com/watch?v=Dd_NgYVOdLk)
+# Calculate the character error rate within each word (using the levenshtein edit distance dp algo https://www.youtube.com/watch?v=Dd_NgYVOdLk)
 def character_error_rate(word1, word2):
     len1 = len(word1)
     len2 = len(word2)
